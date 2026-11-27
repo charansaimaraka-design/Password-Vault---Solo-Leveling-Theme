@@ -1,3 +1,8 @@
+<img width="1387" height="893" alt="image" src="https://github.com/user-attachments/assets/98c0082c-9779-457e-9c95-8f95dddcc023" />
+<img width="1918" height="1031" alt="image" src="https://github.com/user-attachments/assets/77f8e187-987d-4015-986b-3f66626f2f76" />
+<img width="1863" height="996" alt="image" src="https://github.com/user-attachments/assets/ec5f381c-7689-410d-a7ec-6bd9e55f2aca" />
+
+
 # System Vault — Shadow Monarch Edition
 
 Local Python password vault with the original Solo Leveling wallpapers and Shadow Dungeon panel. Python 3.10+ recommended.
